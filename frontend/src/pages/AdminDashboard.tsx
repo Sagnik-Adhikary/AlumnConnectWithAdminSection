@@ -1,10 +1,8 @@
-import React, { useEffect, useState } from 'react'
+import { useEffect, useState } from 'react'
 import { useAuth } from '../contexts/AuthContext'
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '../components/ui/card'
-import { Button } from '../components/ui/button'
-import { Badge } from '../components/ui/badge'
-import { Tabs, TabsContent, TabsList, TabsTrigger } from '../components/ui/tabs' 
-import { Loader2, Check, X, User, Mail, Calendar, MessageSquare } from 'lucide-react'
+import { Button } from '../components/ui/button' 
+import { Loader2, Check, X, User, Mail, Calendar,} from 'lucide-react'
 import { getApiUrl } from '../config'
 import toast from 'react-hot-toast'
 
